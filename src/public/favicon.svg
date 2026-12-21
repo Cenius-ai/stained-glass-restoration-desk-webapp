@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Stained Glass Restoration Desk">
+  <rect width="64" height="64" fill="#132030"/>
+  <path d="M32 6 58 32 32 58 6 32Z" fill="none" stroke="#bd9121" stroke-width="3"/>
+  <path d="M32 6v52M6 32h52" stroke="#bd9121" stroke-width="2"/>
+  <path d="M32 18 46 32 32 46 18 32Z" fill="#bd9121" opacity="0.55"/>
+  <path d="M32 6 46 32 32 46 18 32Z" fill="none" stroke="#f5fbff" stroke-width="1" opacity="0.6"/>
+</svg>
