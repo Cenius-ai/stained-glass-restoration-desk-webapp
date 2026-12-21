@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "users": [
+    {
+      "id": "e4494e23-c6ab-4384-8e3c-28e29f6783d9",
+      "email": "cenius@cenius.ai",
+      "name": "Cenius Conservator",
+      "passwordHash": "14729d739c08a459426d2d877fe8b63d675fcd65822fe9338bbf201d085dde39",
+      "salt": "d54b93253bc25a920cc2a0431d854a46",
+      "createdAt": "2026-10-08T22:48:09.380Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "d39c2095-6f40-40e5-939f-589dd6de5678",
+      "userId": "e4494e23-c6ab-4384-8e3c-28e29f6783d9",
+      "createdAt": "2026-10-08T22:48:45.502Z",
+      "expiresAt": "2026-10-15T22:48:45.502Z"
+    },
+    {
+      "id": "cde30430-d158-412e-9d5d-e0f950e9b147",
+      "userId": "e4494e23-c6ab-4384-8e3c-28e29f6783d9",
+      "createdAt": "2026-10-08T22:49:17.172Z",
+      "expiresAt": "2026-10-15T22:49:17.172Z"
+    }
+  ],
+  "windows": [
+    {
+      "name": "East chancel — St Anne and the Virgin",
+      "site": "St Anne, Marbury",
+      "status": "in_restoration",
+      "installedYear": 1874,
+      "craftNotes": "Three-light chancel window, Munich-style painted quarries. Saddle bars replaced in the 1954 restoration.",
+      "id": "ad472e15-6160-417c-bd01-a5abd3dee91e",
+      "createdAt": "2026-10-08T22:48:09.383Z",
+      "updatedAt": "2026-10-08T22:48:09.383Z"
+    },
+    {
+      "name": "South aisle trefoil — St Christopher",
+      "site": "All Saints, Norbury",
+      "status": "conserved",
+      "installedYear": 1901,
+      "craftNotes": "Single trefoil light, leaded with drawn came after the 1901 rebuild.",
+      "id": "bc7f4a31-c214-43c1-ac43-82efb070527b",
+      "createdAt": "2026-10-08T22:48:09.391Z",
+      "updatedAt": "2026-10-08T22:48:09.391Z"
+    },
+    {
+      "name": "West rose — Creation",
+      "site": "St Mary the Virgin, Cheadle",
+      "status": "active",
+      "installedYear": 1521,
+      "craftNotes": "Five-metre rose, medieval white glass with later insertions in the outer ring.",
+      "id": "bc2eab59-f71f-4b7e-809a-5ae26e5328df",
+      "createdAt": "2026-10-08T22:48:09.396Z",
+      "updatedAt": "2026-10-08T22:48:09.396Z"
+    },
+    {
+      "name": "Lady chapel pair — Annunciation and Visitation",
+      "site": "St Cuthbert, Hayfield",
+      "status": "in_restoration",
+      "installedYear": 1898,
+      "craftNotes": "Two-light Lady chapel window, painted and stained; both panels now off the ferramenta.",
+      "id": "53108a5a-bb4a-4e3f-96e8-ea5bde074a05",
+      "createdAt": "2026-10-08T22:48:09.399Z",
+      "updatedAt": "2026-10-08T22:48:09.399Z"
+    },
+    {
+      "name": "North nave clerestory — Kings and Prophets",
+      "site": "Holy Trinity, Bollington",
+      "status": "conserved",
+      "installedYear": 1866,
+      "craftNotes": "Four clerestory lights with protective glazing installed after the 2019 storm.",
+      "id": "89e45b3e-06ef-4435-aa07-86679ce30b85",
+      "createdAt": "2026-10-08T22:48:09.407Z",
+      "updatedAt": "2026-10-08T22:48:09.407Z"
+    },
+    {
+      "name": "Baptistry light — Baptism of Christ",
+      "site": "St Michael, Mottram",
+      "status": "active",
+      "installedYear": 1922,
+      "craftNotes": "Single baptistry light, heavy drawn glass with painted figures.",
+      "id": "ea291cb0-31e8-4807-992e-f32e1d436be8",
+      "createdAt": "2026-10-08T22:48:09.410Z",
+      "updatedAt": "2026-10-08T22:48:09.410Z"
+    }
+  ],
+  "surveys": [
+    {
+      "windowId": "ad472e15-6160-417c-bd01-a5abd3dee91e",
+      "surveyedOn": "2026-09-30",
+      "overallCondition": "poor",
+      "crackedQuarry": "Nine quarries cracked across the tracery head; three lifted clear of the lead at the saddle bar.",
+      "leadCame": "South edge came bowed and oxidised, with two broken soldered joints.",
+      "id": "05590879-4925-497d-ac96-51baddee5426",
+      "createdAt": "2026-10-08T22:48:09.384Z"
+    },
+    {
+      "windowId": "ad472e15-6160-417c-bd01-a5abd3dee91e",
+      "surveyedOn": "2026-08-05",
+      "overallCondition": "fair",
+      "crackedQuarry": "",
+      "leadCame": "Came sound; two tie bars show surface corrosion only.",
+      "id": "948daf9b-4dd7-48f8-a7e0-821ef21ad68a",
+      "createdAt": "2026-10-08T22:48:09.385Z"
+    },
+    {
+      "windowId": "bc7f4a31-c214-43c1-ac43-82efb070527b",
+      "surveyedOn": "2026-09-23",
+      "overallCondition": "stable",
+      "crackedQuarry": "",
+      "leadCame": "Came and ties sound; light surface grime only.",
+      "id": "c05e0911-2b19-41e1-898f-c482f11b7020",
+      "createdAt": "2026-10-08T22:48:09.393Z"
+    },
+    {
+      "windowId": "bc2eab59-f71f-4b7e-809a-5ae26e5328df",
+      "surveyedOn": "2026-09-08",
+      "overallCondition": "fair",
+      "crackedQuarry": "Two quarries fractured at the centre boss; both stable and not yet dished.",
+      "leadCame": "",
+      "id": "3b209051-7e79-4ea2-88e9-b4affd3b2b8c",
+      "createdAt": "2026-10-08T22:48:09.397Z"
+    },
+    {
+      "windowId": "53108a5a-bb4a-4e3f-96e8-ea5bde074a05",
+      "surveyedOn": "2026-10-05",
+      "overallCondition": "critical",
+      "crackedQuarry": "Sixteen quarries broken or deeply cracked across the Visitation panel.",
+      "leadCame": "Came perished along the full head; both panels lifted to the bench for repair.",
+      "id": "5d25919a-05f9-466a-b1b7-30ec208e6183",
+      "createdAt": "2026-10-08T22:48:09.400Z"
+    },
+    {
+      "windowId": "53108a5a-bb4a-4e3f-96e8-ea5bde074a05",
+      "surveyedOn": "2026-06-10",
+      "overallCondition": "poor",
+      "crackedQuarry": "Four quarries cracked near the lower border.",
+      "leadCame": "Came bowed centrally with two open joints.",
+      "id": "b70a05c4-93c6-4b49-9dc4-6da25ca9eab9",
+      "createdAt": "2026-10-08T22:48:09.401Z"
+    },
+    {
+      "windowId": "89e45b3e-06ef-4435-aa07-86679ce30b85",
+      "surveyedOn": "2026-08-14",
+      "overallCondition": "stable",
+      "crackedQuarry": "",
+      "leadCame": "Came sound; two quarries re-puttied after the storm of 2019.",
+      "id": "1edaefc4-6a68-4adb-8218-c2ff37081016",
+      "createdAt": "2026-10-08T22:48:09.408Z"
+    },
+    {
+      "windowId": "ea291cb0-31e8-4807-992e-f32e1d436be8",
+      "surveyedOn": "2026-08-24",
+      "overallCondition": "fair",
+      "crackedQuarry": "One quarry holed at the lower border; leaded over and noted for replacement.",
+      "leadCame": "",
+      "id": "817a2b73-f7b8-4734-83bd-9e096aac6267",
+      "createdAt": "2026-10-08T22:48:09.411Z"
+    }
+  ],
+  "firings": [
+    {
+      "windowId": "ad472e15-6160-417c-bd01-a5abd3dee91e",
+      "firingDate": "2026-10-02",
+      "cone": "018",
+      "soakMinutes": 12,
+      "kiln": "Kiln 2 — schedule PG-4",
+      "notes": "Second paint firing on the Annunciation face; flux held, no bubbling.",
+      "id": "9907b40a-d4e1-48f9-bee7-3780e55d271e",
+      "createdAt": "2026-10-08T22:48:09.386Z"
+    },
+    {
+      "windowId": "ad472e15-6160-417c-bd01-a5abd3dee91e",
+      "firingDate": "2026-09-17",
+      "cone": "016",
+      "soakMinutes": 20,
+      "kiln": "Kiln 2 — schedule PG-3",
+      "notes": "Silver stain on the canopy; edge tone even across all three quarries.",
+      "id": "3355f6f6-e715-430f-9420-dbd7972532f0",
+      "createdAt": "2026-10-08T22:48:09.387Z"
+    },
+    {
+      "windowId": "bc7f4a31-c214-43c1-ac43-82efb070527b",
+      "firingDate": "2026-07-04",
+      "cone": "014",
+      "soakMinutes": 8,
+      "kiln": "Kiln 1 — schedule S-1",
+      "notes": "Touch-up firing for the bishop's staff; no colour shift.",
+      "id": "aaa78eb0-3653-49e0-bbb6-10d1fc703052",
+      "createdAt": "2026-10-08T22:48:09.394Z"
+    },
+    {
+      "windowId": "bc2eab59-f71f-4b7e-809a-5ae26e5328df",
+      "firingDate": "2026-08-25",
+      "cone": "010",
+      "soakMinutes": 6,
+      "kiln": "Kiln 1 — schedule R-2",
+      "notes": "Repair firing for a replacement quarry in the outer ring.",
+      "id": "c4995fb5-3a2d-40f3-a3ec-d7a99c787a51",
+      "createdAt": "2026-10-08T22:48:09.397Z"
+    },
+    {
+      "windowId": "53108a5a-bb4a-4e3f-96e8-ea5bde074a05",
+      "firingDate": "2026-10-06",
+      "cone": "022",
+      "soakMinutes": 30,
+      "kiln": "Kiln 1 — schedule V-9",
+      "notes": "Overglaze enamel on the Visitation faces; long soak for the flesh tones.",
+      "id": "04dece0a-44f2-40cc-a053-2f72999c2a5b",
+      "createdAt": "2026-10-08T22:48:09.402Z"
+    },
+    {
+      "windowId": "53108a5a-bb4a-4e3f-96e8-ea5bde074a05",
+      "firingDate": "2026-09-26",
+      "cone": "012",
+      "soakMinutes": 15,
+      "kiln": "Kiln 1 — schedule V-8",
+      "notes": "Trace-line firing for the Annunciation canopy.",
+      "id": "49ca02ae-b8ed-43a4-b094-0fbac0f4a145",
+      "createdAt": "2026-10-08T22:48:09.404Z"
+    },
+    {
+      "windowId": "89e45b3e-06ef-4435-aa07-86679ce30b85",
+      "firingDate": "2026-05-13",
+      "cone": "08",
+      "soakMinutes": 10,
+      "kiln": "Kiln 2 — schedule C-5",
+      "notes": "Final firing for the replacement canopies; no devitrification on the surface.",
+      "id": "1d41001f-38d1-4ed0-82a5-73f099edbd9d",
+      "createdAt": "2026-10-08T22:48:09.409Z"
+    }
+  ],
+  "approvals": [
+    {
+      "windowId": "ad472e15-6160-417c-bd01-a5abd3dee91e",
+      "treatment": "Re-lead the three chancel lights and re-putty the perimeter.",
+      "donorDedication": "Given in memory of Margaret Ellery, who tended these lights for forty years.",
+      "status": "pending",
+      "approvedByName": "",
+      "decidedOn": null,
+      "id": "6a9201dc-fbc1-4ea0-a72d-853ac8a9c64e",
+      "createdAt": "2026-10-08T22:48:09.388Z"
+    },
+    {
+      "windowId": "ad472e15-6160-417c-bd01-a5abd3dee91e",
+      "treatment": "Re-fire the painted quarries and reinstate the saddle bars.",
+      "donorDedication": "In thanksgiving for the Marbury bell ringers.",
+      "status": "approved",
+      "approvedByName": "H. Ashworth, Studio Lead",
+      "decidedOn": "2026-09-04",
+      "id": "51f735c5-1a5f-42f6-989b-ea38db9fa127",
+      "createdAt": "2026-10-08T22:48:09.389Z"
+    },
+    {
+      "windowId": "bc7f4a31-c214-43c1-ac43-82efb070527b",
+      "treatment": "Clean the panels with de-ionised water and re-putty the bottom edge.",
+      "donorDedication": "From the Norbury Women's Institute, 1974.",
+      "status": "approved",
+      "approvedByName": "H. Ashworth, Studio Lead",
+      "decidedOn": "2026-07-10",
+      "id": "04e5f35a-f1a1-46c2-9473-d21a618376b3",
+      "createdAt": "2026-10-08T22:48:09.395Z"
+    },
+    {
+      "windowId": "bc2eab59-f71f-4b7e-809a-5ae26e5328df",
+      "treatment": "Survey and stabilise the tracery; no treatment approved pending faculty.",
+      "donorDedication": "In memory of Canon R. Whitfield, who commissioned the 1988 survey.",
+      "status": "pending",
+      "approvedByName": "",
+      "decidedOn": null,
+      "id": "e4091d28-c87b-4db6-970a-8528d5730312",
+      "createdAt": "2026-10-08T22:48:09.398Z"
+    },
+    {
+      "windowId": "53108a5a-bb4a-4e3f-96e8-ea5bde074a05",
+      "treatment": "Remove the Lady chapel pair to the bench and re-lead both panels.",
+      "donorDedication": "Given in memory of Thomas and Alice Renshaw of Hayfield.",
+      "status": "approved",
+      "approvedByName": "M. Delacroix, Conservator",
+      "decidedOn": "2026-08-29",
+      "id": "d391ef02-1a32-4e01-a733-0904a91452ea",
+      "createdAt": "2026-10-08T22:48:09.405Z"
+    },
+    {
+      "windowId": "53108a5a-bb4a-4e3f-96e8-ea5bde074a05",
+      "treatment": "Gild the nimbus of the Annunciation angel with 23.5 carat leaf.",
+      "donorDedication": "A gift from the Hayfield Guild of Weavers.",
+      "status": "pending",
+      "approvedByName": "",
+      "decidedOn": null,
+      "id": "f8185ced-144c-49fd-8d55-3bc7af4e2a70",
+      "createdAt": "2026-10-08T22:48:09.406Z"
+    },
+    {
+      "windowId": "89e45b3e-06ef-4435-aa07-86679ce30b85",
+      "treatment": "Re-putty the six clerestory panels and reinstate the protective glazing.",
+      "donorDedication": "In memory of the Bollington mill hands named on the south wall.",
+      "status": "approved",
+      "approvedByName": "H. Ashworth, Studio Lead",
+      "decidedOn": "2026-05-21",
+      "id": "5dbba444-cb42-429d-b95c-6b48b7525bad",
+      "createdAt": "2026-10-08T22:48:09.410Z"
+    },
+    {
+      "windowId": "ea291cb0-31e8-4807-992e-f32e1d436be8",
+      "treatment": "Replace the holed border quarry and re-putty the panel.",
+      "donorDedication": "Given by the Mottram Sunday School in memory of Miss E. Bradbury.",
+      "status": "pending",
+      "approvedByName": "",
+      "decidedOn": null,
+      "id": "104bf7dd-d7d0-4487-b12c-a3b87745d8a6",
+      "createdAt": "2026-10-08T22:48:09.412Z"
+    }
+  ]
+}

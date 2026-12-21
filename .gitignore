@@ -1,0 +1,10 @@
+# Environment: never commit a real .env
+.env
+
+# Scratch files from the atomic store writes and local experiments
+*.tmp
+.tmp/
+
+# Dependency directories, if a package manager is ever introduced
+node_modules/
+vendor/
